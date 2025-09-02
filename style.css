@@ -1,0 +1,50 @@
+body {
+    font-family: Georgia, serif; 
+    margin: 0;
+    padding: 0;
+    background-color: #fdfdfd;
+    line-height: 1.6;
+}
+
+
+header {
+    background-color: #222;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+.subtitulo {
+    
+    font-style: italic;
+    margin: 5px 0 0;
+}
+
+
+main {
+    max-width: 800px;
+    margin: 20px auto;
+    padding: 0 15px;
+}
+
+
+article h2 {
+    text-align: center;
+    margin-bottom: 15px;
+}
+
+article img {
+    display: block;
+    margin: 0 auto 15px;
+    max-width: 100%;
+    height: auto;
+    border: 2px solid #ccc;
+}
+
+/* Rodapé */
+footer {
+    text-align: center;
+    background: #eee;
+    padding: 10px;
+    margin-top: 30px;
+}
